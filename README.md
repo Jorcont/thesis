@@ -16,8 +16,6 @@ This repository contains the research code accompanying the master's thesis:
 
 The thesis studies the sample efficiency of meta-learning for PV power forecasting: how much site-specific data is needed to adapt a forecasting model to a new deployment.
 
-**Thesis document:** TODO — add a link to the thesis PDF or university repository.
-
 ## Features
 
 - Gradient-based meta-learning experiments using MAML and ANIL
